@@ -1,0 +1,5 @@
+nse
+pandas>=2.0
+pyarrow
+duckdb
+pytest
