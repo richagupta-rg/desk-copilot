@@ -1,4 +1,4 @@
-"""Central config: saare paths aur settings yahan. Baaki files yahin se import karengi."""
+"""Central Config: All paths and settings are here. Other files will import from this location."""
 
 import logging
 from pathlib import Path
@@ -21,13 +21,13 @@ SLEEP_SECONDS = 1.0
 
 
 def ensure_dirs() -> None:
-    """Zaruri folders na ho toh bana do."""
+    """Ensure that all required directories exist."""
     for d in (BRONZE_NSE_EQUITY_DIR, SILVER_DIR, QUARANTINE_DIR, TMP_NSE_DIR):
         d.mkdir(parents=True, exist_ok=True)
 
 
 def get_logger(name: str) -> logging.Logger:
-    """Timestamp ke saath logs. print() se behtar: level, time aur source naam milta hai."""
+    """Logs with timestamps. Better than print(): includes level, time, and source name."""
     logging.basicConfig(
         level=logging.INFO,
         format="%(asctime)s | %(levelname)s | %(name)s | %(message)s",

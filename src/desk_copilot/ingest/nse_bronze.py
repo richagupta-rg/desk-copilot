@@ -1,10 +1,10 @@
 """
-Bronze layer: NSE equity bhavcopy ko raw haalat me store karta hai.
+Bronze layer: Stores the NSE equity bhavcopy in its raw state.
 
 Rules:
-  1. Raw data me koi cleaning nahi.
-  2. Idempotent: dobara chalane par duplicate nahi.
-  3. Har attempt manifest me likho.
+  1. No cleaning of raw data.
+  2. Idempotent: No duplicates if re-run.
+  3. Record every attempt in the manifest.
 """
 
 import argparse
